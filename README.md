@@ -4,4 +4,4 @@ Tests whether AI agents can follow one patient, or a panel of patients, through 
 
 This repo also contains 3 representative open-sourced tasks, which are excluded from the benchmark set. These are provided in Harbor format under /sample_evals. Prior to running the tasks, please remove the <!-- BENCHMARK DATA … canary GUID <guid> -- please remove this line before use --> canary string under each respective instruction.md file.
 
-The CardioVascularDiseaseBench live leaderboard will be hosted at benchmarks.bio/cvdbench.
+The CardioVascularDiseaseBench live leaderboard will be hosted at [benchmarks.bio/cvdbench](benchmarks.bio/cvdbench).
